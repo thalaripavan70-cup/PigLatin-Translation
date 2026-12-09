@@ -1,8 +1,3 @@
-"""Pig Latin , by AI Sweigart al@inventwithpython.com
-Translate English messeges into Igpay Atinlay.
-View this code at http://nostrach.com/big-book-small-python-projects
-Tags: short,word"""
-
 try:
     import pyperclip
 except ImportError:
@@ -11,10 +6,7 @@ except ImportError:
 VOWELS = ('a' ,'e' , 'i' , 'o' , 'u' , 'y')
 
 def main():
-    print(''' Igpay Atinlay (Pig Latin)
-By AI Sweigart al@inventwithpython.com
-
-Enter your messege:''')
+    print("Enter your messege:")
     pigLatin = englishToPigLatin(input('> '))
 
     print(pigLatin)
